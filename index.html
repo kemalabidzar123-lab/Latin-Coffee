@@ -11,14 +11,14 @@
   :root{--blue:#0A1EB5;--blue2:#0038C8;--blue3:#0057D9;--light:#EAF1FF;--peach:#FFD9C0}
   a{text-decoration:none}
 
-  /* NAVBAR - putih, logo perahu kertas biru */
+  /* NAVBAR */
   nav{position:fixed;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:14px 36px;background:rgba(255,255,255,.96);box-shadow:0 2px 15px rgba(10,30,181,.08);z-index:100}
   .logo{display:flex;align-items:center;gap:10px;color:var(--blue);font-family:'Archivo Black',sans-serif;font-size:24px;letter-spacing:4px}
   .logo small{display:block;font-family:'Poppins',sans-serif;font-size:8px;letter-spacing:3px;font-weight:800}
   nav .links a{margin-left:26px;color:var(--blue);font-weight:700;font-size:13px}
   .btn-nav{background:var(--blue);color:#fff!important;padding:11px 22px;border-radius:30px}
 
-  /* HERO - SAIL INTO THE FLAVOUR persis gambar 1 */
+  /* HERO */
   .hero{background:radial-gradient(circle at 70% 20%, #0057D9 0%, #0A1EB5 55%, #070F7A 100%);color:#fff;padding:150px 24px 70px;text-align:center;position:relative;overflow:hidden}
   .hero .label{font-weight:800;letter-spacing:3px;font-size:13px;opacity:.9}
   .hero h1{font-family:'Archivo Black',sans-serif;font-size:clamp(48px,9vw,96px);line-height:.95;letter-spacing:-1px;margin:22px 0 10px}
@@ -35,17 +35,17 @@
   .section{max-width:1150px;margin:0 auto;padding:70px 20px}
   .eyebrow{text-align:center;color:var(--blue);font-weight:900;letter-spacing:4px;font-size:12px}
   .section h2{font-family:'Archivo Black',sans-serif;text-align:center;font-size:clamp(30px,5vw,44px);color:var(--blue);margin:12px 0 10px;line-height:1.1}
-  .section .sub{text-align:center;color:#5A6B8D;max-width:650px;margin:0 auto 40px;line-height:1.7}
+  .section .sub{text-align:center;color:#5A6B7D;max-width:650px;margin:0 auto 40px;line-height:1.7}
 
-  /* FILOSOFI LOGO - biru full kayak gambar 2 */
+  /* FILOSOFI LOGO */
   .filosofi{background:var(--blue);color:#fff;border-radius:32px;padding:48px 28px;text-align:center}
-  .filosofi .logo-big{width:260px;max-width:80%;margin:10px auto}
+  .filosofi .logo-big{width:300px;max-width:85%;margin:10px auto;display:block}
   .filosofi h3{font-family:'Archivo Black',sans-serif;font-size:clamp(28px,5vw,48px);letter-spacing:1px;margin:18px 0}
   .filosofi p{max-width:680px;margin:0 auto;line-height:1.8;opacity:.92}
   .filosofi .chips{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:26px}
   .filosofi .chips span{background:rgba(255,255,255,.15);padding:9px 16px;border-radius:30px;font-size:13px;font-weight:600}
 
-  /* FILOSOFI NAMA - LATIN = LATTE INDONESIA kayak gambar 3 */
+  /* FILOSOFI NAMA */
   .nama{background:linear-gradient(180deg,#0A1EB5,#070F7A);color:#fff;border-radius:32px;padding:50px 28px;text-align:center}
   .nama .latin-big{font-family:'Archivo Black',sans-serif;font-size:clamp(70px,15vw,150px);line-height:.9;letter-spacing:6px}
   .nama .coffee-brunch{font-weight:800;letter-spacing:8px;font-size:clamp(14px,3vw,24px);margin-top:6px}
@@ -69,7 +69,7 @@
   .price{font-weight:900;font-size:18px;color:var(--blue)}
   .add{background:var(--blue);color:#fff;border:none;padding:10px 18px;border-radius:20px;font-weight:800;cursor:pointer}
 
-  /* ABOUT + LOKASI / JAM */
+  /* LOKASI & JAM */
   .info{display:flex;gap:24px;flex-wrap:wrap;justify-content:center}
   .info-box{flex:1;min-width:260px;background:var(--light);border-radius:24px;padding:28px}
   .info-box h3{color:var(--blue);margin-bottom:12px}
@@ -86,8 +86,17 @@
 
 <nav>
   <div class="logo">
-    <!-- LOGO PERAHU KERTAS PUTIH / BIRU -->
-    <svg width="42" viewBox="0 0 220 140" viewBox="0 0 100 70" fill="none"><path d="M50 5 L95 30 L50 65 L5 30 Z" fill="#0A1EB5"/><path d="M50 5 L50 65 M5 30 L95 30 M50 5 L78 30 L50 65 M50 5 L22 30 L50 65" stroke="white" stroke-width="3"/></svg>
+    <!-- LOGO PERAHU KERTAS - VERSI BIRU (karena background putih) -->
+    <svg width="46" height="30" viewBox="0 0 1000 600" fill="none">
+      <g fill="#0A1EB5" stroke="white" stroke-width="16" stroke-linejoin="round">
+        <polygon points="450,30 425,325 660,225"/>
+        <polygon points="110,290 425,325 320,185"/>
+        <polygon points="110,290 425,325 450,505 190,505"/>
+        <polygon points="425,325 660,225 890,210"/>
+        <polygon points="425,325 890,210 890,280"/>
+        <polygon points="425,325 890,280 800,505 450,505"/>
+      </g>
+    </svg>
     <div>LATIN<small>COFFEE & BRUNCH</small></div>
   </div>
   <div class="links">
@@ -99,7 +108,6 @@
   </div>
 </nav>
 
-<!-- HERO -->
 <header class="hero">
   <div class="label">TAGLINE</div>
   <h1>SAIL INTO<br>THE FLAVOUR</h1>
@@ -117,29 +125,26 @@
   <p class="hero-foot">Latin bukan sekadar tempat ngopi.<br>Ini tempatmu isi energi dan narik napas sebelum kembali berlayar.</p>
 </header>
 
-<!-- FILOSOFI LOGO -->
 <section class="section" id="filosofi">
   <div class="filosofi">
     <div class="eyebrow" style="color:#FFD9C0">FILOSOFI LOGO</div>
-
-<svg class="logo-big" viewBox="0 0 220 140" fill="none" style="width:280px;max-width:80%;display:block;margin:10px auto">
-  <polygon points="110,8 208,70 110,132 12,70" fill="white"/>
-  <g stroke="#0A1EB5" stroke-width="5" stroke-linecap="round">
-    <line x1="110" y1="8" x2="110" y2="132"/>
-    <line x1="12" y1="70" x2="208" y2="70"/>
-    <line x1="110" y1="8" x2="60" y2="70"/>
-    <line x1="110" y1="8" x2="160" y2="70"/>
-    <line x1="110" y1="132" x2="60" y2="70"/>
-    <line x1="110" y1="132" x2="160" y2="70"/>
-  </g>
-</svg>
+    <!-- LOGO PERAHU KERTAS - VERSI PUTIH (karena background biru) - INI YANG SAMA PERSIS KAYA GAMBAR LO -->
+    <svg class="logo-big" viewBox="0 0 1000 600" fill="none">
+      <g fill="white" stroke="#0A1EB5" stroke-width="16" stroke-linejoin="round">
+        <polygon points="450,30 425,325 660,225"/>
+        <polygon points="110,290 425,325 320,185"/>
+        <polygon points="110,290 425,325 450,505 190,505"/>
+        <polygon points="425,325 660,225 890,210"/>
+        <polygon points="425,325 890,210 890,280"/>
+        <polygon points="425,325 890,280 800,505 450,505"/>
+      </g>
+    </svg>
     <h3>PERAHU KERTAS</h3>
     <p>Sebagai simbol perjalanan Latin Coffee yang dimulai dengan kesederhanaan. Dengan harapan dapat tumbuh bersama penikmatnya ke arah yang lebih baik.</p>
     <div class="chips"><span>⛵ Sederhana</span><span>🌊 Perjalanan</span><span>🤝 Tumbuh Bersama</span></div>
   </div>
 </section>
 
-<!-- FILOSOFI NAMA -->
 <section class="section" id="about" style="padding-top:0">
   <div class="nama">
     <div class="eyebrow" style="color:#FFD9C0">FILOSOFI NAMA</div>
@@ -152,7 +157,6 @@
   </div>
 </section>
 
-<!-- LATIN ENERGY SERIES -->
 <section class="section" id="energy" style="padding-top:0">
   <div class="eyebrow">MENU ANDALAN</div>
   <h2>LATIN ENERGY SERIES</h2>
@@ -188,7 +192,6 @@
   </div>
 </section>
 
-<!-- LOKASI & JAM -->
 <section class="section" id="visit" style="padding-top:0">
   <div class="eyebrow">VISIT US</div>
   <h2>Ketemu di Kampus, Yuk Berlayar</h2>
@@ -201,7 +204,20 @@
 </section>
 
 <footer>
-  <div class="logo" style="font-size:30px">⛵ LATIN<small style="color:#FFD9C0">COFFEE & BRUNCH</small></div>
+  <div class="logo" style="justify-content:center">
+    <!-- LOGO PERAHU KERTAS - VERSI PUTIH (footer background biru) -->
+    <svg width="52" height="32" viewBox="0 0 1000 600" fill="none">
+      <g fill="white" stroke="#0A1EB5" stroke-width="16" stroke-linejoin="round">
+        <polygon points="450,30 425,325 660,225"/>
+        <polygon points="110,290 425,325 320,185"/>
+        <polygon points="110,290 425,325 450,505 190,505"/>
+        <polygon points="425,325 660,225 890,210"/>
+        <polygon points="425,325 890,210 890,280"/>
+        <polygon points="425,325 890,280 800,505 450,505"/>
+      </g>
+    </svg>
+    LATIN<small style="color:#FFD9C0">COFFEE & BRUNCH</small>
+  </div>
   <p style="margin:16px 0;opacity:.9">Sail Into The Flavour • Latte Indonesia</p>
   <a href="https://wa.me/6283898071639">Chat WhatsApp: +62 838-9807-1639 →</a>
   <p style="margin-top:20px;opacity:.6;font-size:13px">FEB UI, Depok • © 2026 Latin Coffee and Brunch</p>
