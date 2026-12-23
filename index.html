@@ -1,131 +1,151 @@
 <!DOCTYPE html>
-<html>
+<html lang="id">
 <head>
-<title>LATIN COFFEE AND BRUNCH</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LATIN - Coffee & Space</title>
 <style>
-  body {
-    font-family: 'Segoe UI', sans-serif;
-    margin: 0;
-    background: #1500ff;
-    color: #ffffff;
-  }
-  header {
-    background: linear-gradient(180deg, #ffffff, #efefef);
-    color: rgb(255, 255, 255);
-    text-align: center;
-    padding: 60px 20px;
-    border-bottom: 5px solid #FFD700;
-  }
-  header h1 {
-    font-size: 48px;
-    letter-spacing: 3px;
-    margin: 0;
-    color: white;
-  }
-  header p {
-    color: #D6E8FF;
-    font-size: 16px;
-  }
-  .container {
-    max-width: 900px;
-    margin: auto;
-    padding: 30px 20px;
-  }
-  h2 {
-    color: #1E5AA8;
-    border-left: 5px solid #1E5AA8;
-    padding-left: 12px;
-  }
-  .card {
-  background: white;
-  padding: 20px;
-  border-radius: 20px;
-  width: 250px;
-  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
-}
-  .card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 20px 30px rgba(0,0,0,0.25);
-  .card h3 {
-  margin: 0 0 5px 0;
-}
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; }
+  body { background: #F5F0E8; color: #2B2118; }
 
-.card span {
-  display: block;
-  margin-top: 10px;
-}
-}
-  .card b {
-    color: #0040ff;
-    font-size: 18px;
+  /* NAVBAR - nempel terus kayak Fore */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0;
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 18px 40px; background: rgba(255,255,255,0.95);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08); z-index: 100;
   }
-  .card span {
-    color: #000000;
-    font-weight: bold;
-    font-size: 18px;
+  nav .logo { font-size: 28px; font-weight: 900; letter-spacing: 5px; color: #3E2A1E; }
+  nav .logo span { color: #C08A3E; }
+  nav .links a { margin-left: 30px; text-decoration: none; color: #3E2A1E; font-weight: 600; font-size: 14px; }
+  nav .btn-order { background: #3E2A1E; color: white !important; padding: 10px 20px; border-radius: 30px; }
+
+  /* HERO - foto full layar kayak Fore */
+  .hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=1600&q=80');
+    background-size: cover; background-position: center;
+    display: flex; flex-direction: column; justify-content: center; align-items: center;
+    text-align: center; color: white; padding: 20px;
   }
-  .visi {
-    background: rgb(255, 255, 255);
-    border: 2px solid #0000ff;
-    border-radius: 15px;
-    padding: 20px;
-    text-align: center;
-    margin-top: 25px;
+  .hero small { letter-spacing: 6px; font-size: 13px; color: #E8C99A; }
+  .hero h1 { font-size: 64px; line-height: 1; margin: 15px 0; letter-spacing: 3px; }
+  .hero p { font-size: 18px; max-width: 550px; opacity: 0.9; }
+  .hero .cta { margin-top: 30px; display: flex; gap: 15px; }
+  .hero .cta a { padding: 14px 30px; border-radius: 30px; text-decoration: none; font-weight: bold; }
+  .btn-white { background: white; color: #3E2A1E; }
+  .btn-gold { background: #C08A3E; color: white; }
+
+  /* MENU */
+  .section { max-width: 1100px; margin: 0 auto; padding: 80px 20px; }
+  .section h2 { font-size: 36px; text-align: center; margin-bottom: 5px; }
+  .section .sub { text-align: center; color: #888; margin-bottom: 40px; }
+  .menu-grid { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+  .card {
+    background: white; width: 320px; border-radius: 20px; overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08); transition: 0.3s;
   }
-  .visi b {
-    color: #1E5AA8;
+  .card:hover { transform: translateY(-8px); box-shadow: 0 20px 35px rgba(0,0,0,0.15); }
+  .card img { width: 100%; height: 220px; object-fit: cover; }
+  .card-body { padding: 20px; }
+  .card-body h3 { font-size: 20px; }
+  .card-body p { color: #888; font-size: 14px; margin: 8px 0 15px 0; }
+  .card-bottom { display: flex; justify-content: space-between; align-items: center; }
+  .price { font-weight: 900; font-size: 18px; color: #3E2A1E; }
+  .add { background: #3E2A1E; color: white; border: none; padding: 8px 16px; border-radius: 20px; cursor: pointer; }
+
+  /* ABOUT */
+  .about { display: flex; gap: 40px; align-items: center; flex-wrap: wrap; }
+  .about img { width: 450px; max-width: 100%; border-radius: 20px; }
+  .about-text { flex: 1; min-width: 280px; }
+  .about-text h2 { text-align: left; }
+
+  /* FOOTER */
+  footer { background: #2B2118; color: white; text-align: center; padding: 40px 20px; }
+  footer a { color: #E8C99A; text-decoration: none; font-weight: bold; }
+
+  /* HP */
+  @media (max-width: 600px) {
+    nav { padding: 15px 20px; } nav .links { display: none; }
+    .hero h1 { font-size: 42px; }
+    .card { width: 100%; }
   }
-  a {
-    color: #1E5AA8;
-  }
-  footer {
-    text-align: center;
-    padding: 25px;
-    color: #7A8AA6;
-    font-size: 13px;
-  } .wa-btn {
-  display: block;
-  text-align: center;
-  background: #25D366;
-  color: white !important;
-  font-size: 20px;
-  font-weight: bold;
-  padding: 18px;
-  border-radius: 50px;
-  text-decoration: none;
-  margin: 30px 0 10px 0;
-  box-shadow: 0 5px 15px rgba(37,211,102,0.4);
-}
-.wa-btn:hover {
-  background: #1DA851;
-}
 </style>
 </head>
 <body>
 
-<div class="header">
-  <h1>LATIN COFFEE AND BRUNCH<br>FEB UI</h1>
-  <p>Dari pagi yang mengantuk, sampai siang yang produktif.</p>
-  <div class="tag">KERJA KERAS • KEPERCAYAAN • KEKELUARGAAN</div>
-</div>
-<img src="berry.jpeg" style="width: 100%; max-width: 600px; display: block; margin: 20px auto; border-radius: 20px;">
-<div class="menu">
-  <h2 style="color: white;">☕ LATIN ENERGY SERIES</h2>
-  <div class="card"><b>Cafe Latte</b><span>Rp 18.000</span></div>
-  <div class="card"><b>Latin Aren Latte</b><span>Rp 20.000</span></div>
-  <div class="card"><b>Classic Americano</b><span>Rp 22.000</span></div>
-  <div class="card"><b>Butterscotch Latte</b><span>Rp 20.000</span></div>
-  <div class="card"><b>Mont Blanc</b><span>Rp 25.000</span></div>
-</div>
-<button class="btn" onclick="window.open('https://wa.me/6288213213358?text=Halo%20Latin%20Coffee%20and%20Brunch,%20saya%20mau%20pesan', '_blank')">Pesan via WhatsApp</button>
+<nav>
+  <div class="logo">LATIN<span>.</span></div>
+  <div class="links">
+    <a href="#home">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#about">About</a>
+    <a href="https://wa.me/6285795894122" class="btn-order">Order Now</a>
+  </div>
+</nav>
 
-<button class="btn" onclick="window.open('https://instagram.com/latincoffeebrunch')">Latin Coffee and Brunch</button>
+<section class="hero" id="home">
+  <small>COFFEE & SPACE — TASIKMALAYA</small>
+  <h1>GRIND<br>THE ESSENTIALS.</h1>
+  <p>Kopi enak, tempat nyaman, harga masih masuk akal buat nongkrong tiap hari.</p>
+  <div class="cta">
+    <a href="#menu" class="btn-white">Lihat Menu</a>
+    <a href="https://wa.me/6285795894122" class="btn-gold">Order via WA</a>
+  </div>
+</section>
 
-<div class="footer">
-  IG: @latincoffeebrunch | FEB UI - Universitas Indonesia<br>
-  Senin - Jumat: 07.00 - 18.00 WIB
-  Sabtu: 07.00 - 17.00 WIB
-</div>
+<section class="section" id="menu">
+  <h2>Best Seller Menu</h2>
+  <p class="sub">Yang paling sering dipesan di Latin</p>
+  <div class="menu-grid">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=800&q=80" alt="Cafe Latte">
+      <div class="card-body">
+        <h3>Cafe Latte</h3>
+        <p>Espresso + susu creamy, halus dan aman buat semua orang.</p>
+        <div class="card-bottom"><span class="price">Rp 18.000</span><button class="add" onclick="window.open('https://wa.me/6285795894122?text=Halo Latin, mau pesan Cafe Latte')">Pesan</button></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=800&q=80" alt="Latin Aren">
+      <div class="card-body">
+        <h3>Latin Aren</h3>
+        <p>Signature Latin. Espresso + gula aren asli, manisnya pas.</p>
+        <div class="card-bottom"><span class="price">Rp 20.000</span><button class="add" onclick="window.open('https://wa.me/6285795894122?text=Halo Latin, mau pesan Latin Aren')">Pesan</button></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=800&q=80" alt="Americano">
+      <div class="card-body">
+        <h3>Classic Americano</h3>
+        <p>Buat yang suka pahit, bold, dan gak neko-neko.</p>
+        <div class="card-bottom"><span class="price">Rp 15.000</span><button class="add" onclick="window.open('https://wa.me/6285795894122?text=Halo Latin, mau pesan Americano')">Pesan</button></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="about">
+    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=900&q=80" alt="Latin Cafe">
+    <div class="about-text">
+      <h2>More Than Just Coffee</h2>
+      <p style="margin-top:15px; line-height:1.7; color:#555;">Latin bukan cuma tempat ngopi. Ini tempat lo ngerjain tugas, nongkrong sama temen, atau sekedar kabur bentar dari rutinitas. Kopi diracik manual, tempatnya dibikin senyaman mungkin.</p>
+      <p style="margin-top:15px; font-weight:bold;">📍 Tasikmalaya, Jawa Barat<br>🕐 07.00 - 23.00 Setiap Hari</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <h2 style="letter-spacing:5px;">LATIN.</h2>
+  <p style="margin:10px 0;">Kopi enak, gak harus mahal.</p>
+  <a href="https://wa.me/6285795894122">Chat WhatsApp →</a>
+  <p style="margin-top:20px; opacity:0.5; font-size:13px;">© 2026 Latin Coffee. All rights reserved.</p>
+</footer>
 
 </body>
 </html>
