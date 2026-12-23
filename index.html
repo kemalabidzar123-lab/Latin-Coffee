@@ -3,148 +3,197 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>LATIN - Coffee & Space</title>
+<title>LATIN — Coffee & Brunch | Latte Indonesia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Poppins:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; }
-  body { background: #F5F0E8; color: #2B2118; }
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+  body{background:#fff;color:#0A1EB5}
+  :root{--blue:#0A1EB5;--blue2:#0038C8;--blue3:#0057D9;--light:#EAF1FF;--peach:#FFD9C0}
+  a{text-decoration:none}
 
-  /* NAVBAR - nempel terus kayak Fore */
-  nav {
-    position: fixed; top: 0; left: 0; right: 0;
-    display: flex; justify-content: space-between; align-items: center;
-    padding: 18px 40px; background: rgba(255,255,255,0.95);
-    box-shadow: 0 2px 10px rgba(0,0,0,0.08); z-index: 100;
-  }
-  nav .logo { font-size: 28px; font-weight: 900; letter-spacing: 5px; color: #3E2A1E; }
-  nav .logo span { color: #C08A3E; }
-  nav .links a { margin-left: 30px; text-decoration: none; color: #3E2A1E; font-weight: 600; font-size: 14px; }
-  nav .btn-order { background: #3E2A1E; color: white !important; padding: 10px 20px; border-radius: 30px; }
+  /* NAVBAR - putih, logo perahu kertas biru */
+  nav{position:fixed;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:14px 36px;background:rgba(255,255,255,.96);box-shadow:0 2px 15px rgba(10,30,181,.08);z-index:100}
+  .logo{display:flex;align-items:center;gap:10px;color:var(--blue);font-family:'Archivo Black',sans-serif;font-size:24px;letter-spacing:4px}
+  .logo small{display:block;font-family:'Poppins',sans-serif;font-size:8px;letter-spacing:3px;font-weight:800}
+  nav .links a{margin-left:26px;color:var(--blue);font-weight:700;font-size:13px}
+  .btn-nav{background:var(--blue);color:#fff!important;padding:11px 22px;border-radius:30px}
 
-  /* HERO - foto full layar kayak Fore */
-  .hero {
-    height: 100vh;
-    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=1600&q=80');
-    background-size: cover; background-position: center;
-    display: flex; flex-direction: column; justify-content: center; align-items: center;
-    text-align: center; color: white; padding: 20px;
-  }
-  .hero small { letter-spacing: 6px; font-size: 13px; color: #E8C99A; }
-  .hero h1 { font-size: 64px; line-height: 1; margin: 15px 0; letter-spacing: 3px; }
-  .hero p { font-size: 18px; max-width: 550px; opacity: 0.9; }
-  .hero .cta { margin-top: 30px; display: flex; gap: 15px; }
-  .hero .cta a { padding: 14px 30px; border-radius: 30px; text-decoration: none; font-weight: bold; }
-  .btn-white { background: white; color: #3E2A1E; }
-  .btn-gold { background: #C08A3E; color: white; }
+  /* HERO - SAIL INTO THE FLAVOUR persis gambar 1 */
+  .hero{background:radial-gradient(circle at 70% 20%, #0057D9 0%, #0A1EB5 55%, #070F7A 100%);color:#fff;padding:150px 24px 70px;text-align:center;position:relative;overflow:hidden}
+  .hero .label{font-weight:800;letter-spacing:3px;font-size:13px;opacity:.9}
+  .hero h1{font-family:'Archivo Black',sans-serif;font-size:clamp(48px,9vw,96px);line-height:.95;letter-spacing:-1px;margin:22px 0 10px}
+  .boats{font-size:42px;letter-spacing:10px;margin:6px 0}
+  .hero p{max-width:620px;margin:16px auto 0;line-height:1.7;opacity:.92}
+  .journey{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin:38px auto 0;max-width:900px;align-items:center}
+  .journey .pill{border:2px dashed rgba(255,255,255,.7);padding:14px 20px;border-radius:60px;font-weight:600;font-size:15px}
+  .journey .arrow{font-size:20px}
+  .hero-cta{margin-top:36px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .hero-cta a{padding:15px 28px;border-radius:30px;font-weight:800;font-size:14px}
+  .btn-white{background:#fff;color:var(--blue)} .btn-ghost{border:2px solid #fff;color:#fff}
+  .hero-foot{margin-top:42px;font-style:italic;opacity:.85;line-height:1.7}
 
-  /* MENU */
-  .section { max-width: 1100px; margin: 0 auto; padding: 80px 20px; }
-  .section h2 { font-size: 36px; text-align: center; margin-bottom: 5px; }
-  .section .sub { text-align: center; color: #888; margin-bottom: 40px; }
-  .menu-grid { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
-  .card {
-    background: white; width: 320px; border-radius: 20px; overflow: hidden;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.08); transition: 0.3s;
-  }
-  .card:hover { transform: translateY(-8px); box-shadow: 0 20px 35px rgba(0,0,0,0.15); }
-  .card img { width: 100%; height: 220px; object-fit: cover; }
-  .card-body { padding: 20px; }
-  .card-body h3 { font-size: 20px; }
-  .card-body p { color: #888; font-size: 14px; margin: 8px 0 15px 0; }
-  .card-bottom { display: flex; justify-content: space-between; align-items: center; }
-  .price { font-weight: 900; font-size: 18px; color: #3E2A1E; }
-  .add { background: #3E2A1E; color: white; border: none; padding: 8px 16px; border-radius: 20px; cursor: pointer; }
+  .section{max-width:1150px;margin:0 auto;padding:70px 20px}
+  .eyebrow{text-align:center;color:var(--blue);font-weight:900;letter-spacing:4px;font-size:12px}
+  .section h2{font-family:'Archivo Black',sans-serif;text-align:center;font-size:clamp(30px,5vw,44px);color:var(--blue);margin:12px 0 10px;line-height:1.1}
+  .section .sub{text-align:center;color:#5A6B8D;max-width:650px;margin:0 auto 40px;line-height:1.7}
 
-  /* ABOUT */
-  .about { display: flex; gap: 40px; align-items: center; flex-wrap: wrap; }
-  .about img { width: 450px; max-width: 100%; border-radius: 20px; }
-  .about-text { flex: 1; min-width: 280px; }
-  .about-text h2 { text-align: left; }
+  /* FILOSOFI LOGO - biru full kayak gambar 2 */
+  .filosofi{background:var(--blue);color:#fff;border-radius:32px;padding:48px 28px;text-align:center}
+  .filosofi .logo-big{width:260px;max-width:80%;margin:10px auto}
+  .filosofi h3{font-family:'Archivo Black',sans-serif;font-size:clamp(28px,5vw,48px);letter-spacing:1px;margin:18px 0}
+  .filosofi p{max-width:680px;margin:0 auto;line-height:1.8;opacity:.92}
+  .filosofi .chips{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+  .filosofi .chips span{background:rgba(255,255,255,.15);padding:9px 16px;border-radius:30px;font-size:13px;font-weight:600}
 
-  /* FOOTER */
-  footer { background: #2B2118; color: white; text-align: center; padding: 40px 20px; }
-  footer a { color: #E8C99A; text-decoration: none; font-weight: bold; }
+  /* FILOSOFI NAMA - LATIN = LATTE INDONESIA kayak gambar 3 */
+  .nama{background:linear-gradient(180deg,#0A1EB5,#070F7A);color:#fff;border-radius:32px;padding:50px 28px;text-align:center}
+  .nama .latin-big{font-family:'Archivo Black',sans-serif;font-size:clamp(70px,15vw,150px);line-height:.9;letter-spacing:6px}
+  .nama .coffee-brunch{font-weight:800;letter-spacing:8px;font-size:clamp(14px,3vw,24px);margin-top:6px}
+  .nama .latte-id{font-family:'Archivo Black',sans-serif;font-size:clamp(24px,5vw,44px);letter-spacing:4px;color:var(--peach);margin:28px 0 14px}
+  .nama p{max-width:700px;margin:0 auto;line-height:1.8;opacity:.92}
+  .nama hr{border:none;border-top:1px solid rgba(255,255,255,.3);max-width:700px;margin:30px auto}
+  .nama .closing{font-size:18px;line-height:1.7}
 
-  /* HP */
-  @media (max-width: 600px) {
-    nav { padding: 15px 20px; } nav .links { display: none; }
-    .hero h1 { font-size: 42px; }
-    .card { width: 100%; }
-  }
+  /* LATIN ENERGY SERIES */
+  .energy-grid{display:flex;flex-wrap:wrap;gap:20px;justify-content:center}
+  .card{background:#fff;width:330px;border-radius:24px;overflow:hidden;box-shadow:0 14px 30px rgba(10,30,181,.12);transition:.3s;border:1px solid #EAF1FF}
+  .card:hover{transform:translateY(-8px)}
+  .card.featured{border:3px solid var(--blue)}
+  .card img{width:100%;height:220px;object-fit:cover}
+  .card-body{padding:20px}
+  .tag{display:inline-block;background:var(--blue);color:#fff;font-size:11px;font-weight:900;padding:6px 12px;border-radius:20px;letter-spacing:1px}
+  .tag.gold{background:#FF8A00}
+  .card-body h3{font-size:21px;color:var(--blue);margin:10px 0 6px}
+  .card-body p{color:#5A6B7D;font-size:14px;line-height:1.6;margin-bottom:16px}
+  .card-bottom{display:flex;justify-content:space-between;align-items:center}
+  .price{font-weight:900;font-size:18px;color:var(--blue)}
+  .add{background:var(--blue);color:#fff;border:none;padding:10px 18px;border-radius:20px;font-weight:800;cursor:pointer}
+
+  /* ABOUT + LOKASI / JAM */
+  .info{display:flex;gap:24px;flex-wrap:wrap;justify-content:center}
+  .info-box{flex:1;min-width:260px;background:var(--light);border-radius:24px;padding:28px}
+  .info-box h3{color:var(--blue);margin-bottom:12px}
+  .info-box p{color:#344054;line-height:1.8;font-size:15px}
+  .info-box b{color:var(--blue)}
+
+  footer{background:var(--blue);color:#fff;text-align:center;padding:50px 20px}
+  footer .logo{justify-content:center;color:#fff}
+  footer a{color:#fff;font-weight:800}
+  @media(max-width:650px){nav{padding:12px 18px}nav .links{display:none}.journey .pill{font-size:13px}}
 </style>
 </head>
 <body>
 
 <nav>
-  <div class="logo">LATIN<span>.</span></div>
+  <div class="logo">
+    <!-- LOGO PERAHU KERTAS PUTIH / BIRU -->
+    <svg width="34" height="26" viewBox="0 0 100 70" fill="none"><path d="M50 5 L95 30 L50 65 L5 30 Z" fill="#0A1EB5"/><path d="M50 5 L50 65 M5 30 L95 30 M50 5 L78 30 L50 65 M50 5 L22 30 L50 65" stroke="white" stroke-width="3"/></svg>
+    <div>LATIN<small>COFFEE & BRUNCH</small></div>
+  </div>
   <div class="links">
-    <a href="#home">Home</a>
-    <a href="#menu">Menu</a>
-    <a href="#about">About</a>
-    <a href="https://wa.me/6285795894122" class="btn-order">Order Now</a>
+    <a href="#filosofi">Filosofi</a>
+    <a href="#energy">Latin Energy Series</a>
+    <a href="#about">About Brand</a>
+    <a href="#visit">Visit Us</a>
+    <a href="https://wa.me/6283898071639" class="btn-nav">Order via WA</a>
   </div>
 </nav>
 
-<section class="hero" id="home">
-  <small>COFFEE & SPACE — TASIKMALAYA</small>
-  <h1>GRIND<br>THE ESSENTIALS.</h1>
-  <p>Kopi enak, tempat nyaman, harga masih masuk akal buat nongkrong tiap hari.</p>
-  <div class="cta">
-    <a href="#menu" class="btn-white">Lihat Menu</a>
-    <a href="https://wa.me/6285795894122" class="btn-gold">Order via WA</a>
+<!-- HERO -->
+<header class="hero">
+  <div class="label">TAGLINE</div>
+  <h1>SAIL INTO<br>THE FLAVOUR</h1>
+  <div class="boats">⛵ ⛵ ⛵</div>
+  <p>Terinspirasi dari kesederhanaan origami, perahu kertas menjadi simbol perjalanan setiap hari:</p>
+  <div class="journey">
+    <div class="pill">dari rumah<br>ke kantor,</div><div class="arrow">→</div>
+    <div class="pill">dari ide<br>ke aksi,</div><div class="arrow">→</div>
+    <div class="pill">dari pagi yang mengantuk<br>ke siang yang produktif.</div>
+  </div>
+  <div class="hero-cta">
+    <a href="#energy" class="btn-white">Coba Latin Energy Series</a>
+    <a href="https://wa.me/6283898071639" class="btn-ghost">Chat WhatsApp →</a>
+  </div>
+  <p class="hero-foot">Latin bukan sekadar tempat ngopi.<br>Ini tempatmu isi energi dan narik napas sebelum kembali berlayar.</p>
+</header>
+
+<!-- FILOSOFI LOGO -->
+<section class="section" id="filosofi">
+  <div class="filosofi">
+    <div class="eyebrow" style="color:#FFD9C0">FILOSOFI LOGO</div>
+    <svg class="logo-big" viewBox="0 0 100 70" fill="none"><path d="M50 5 L95 30 L50 65 L5 30 Z" fill="white"/><path d="M50 5 L50 65 M5 30 L95 30 M50 5 L78 30 L50 65 M50 5 L22 30 L50 65" stroke="#0A1EB5" stroke-width="3"/></svg>
+    <h3>PERAHU KERTAS</h3>
+    <p>Sebagai simbol perjalanan Latin Coffee yang dimulai dengan kesederhanaan. Dengan harapan dapat tumbuh bersama penikmatnya ke arah yang lebih baik.</p>
+    <div class="chips"><span>⛵ Sederhana</span><span>🌊 Perjalanan</span><span>🤝 Tumbuh Bersama</span></div>
   </div>
 </section>
 
-<section class="section" id="menu">
-  <h2>Best Seller Menu</h2>
-  <p class="sub">Yang paling sering dipesan di Latin</p>
-  <div class="menu-grid">
+<!-- FILOSOFI NAMA -->
+<section class="section" id="about" style="padding-top:0">
+  <div class="nama">
+    <div class="eyebrow" style="color:#FFD9C0">FILOSOFI NAMA</div>
+    <div class="latin-big">LATIN</div>
+    <div class="coffee-brunch">COFFEE & BRUNCH</div>
+    <div class="latte-id">LATTE INDONESIA</div>
+    <p>Kenapa Latte Indonesia? Karena latte — atau kopi susu — sudah menjadi teman yang cukup dekat untuk masyarakat Indonesia dalam mengarungi kisahnya setiap hari.</p>
+    <hr>
+    <p class="closing"><b>Latin Coffee & Brunch hadir bukan untuk jadi rumit.</b><br>Latin hadir menjadi teman setia untuk hari produktifmu.</p>
+  </div>
+</section>
 
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=800&q=80" alt="Cafe Latte">
-      <div class="card-body">
-        <h3>Cafe Latte</h3>
-        <p>Espresso + susu creamy, halus dan aman buat semua orang.</p>
-        <div class="card-bottom"><span class="price">Rp 18.000</span><button class="add" onclick="window.open('https://wa.me/6285795894122?text=Halo Latin, mau pesan Cafe Latte')">Pesan</button></div>
-      </div>
-    </div>
-
-    <div class="card">
+<!-- LATIN ENERGY SERIES -->
+<section class="section" id="energy" style="padding-top:0">
+  <div class="eyebrow">MENU ANDALAN</div>
+  <h2>LATIN ENERGY SERIES</h2>
+  <p class="sub">Buat yang butuh energi buat berlayar dari pagi sampai sore. Ini line andalan Latin.</p>
+  <div class="energy-grid">
+    <div class="card featured">
       <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=800&q=80" alt="Latin Aren">
       <div class="card-body">
+        <span class="tag gold">★ BEST SELLER • SIGNATURE</span>
         <h3>Latin Aren</h3>
-        <p>Signature Latin. Espresso + gula aren asli, manisnya pas.</p>
-        <div class="card-bottom"><span class="price">Rp 20.000</span><button class="add" onclick="window.open('https://wa.me/6285795894122?text=Halo Latin, mau pesan Latin Aren')">Pesan</button></div>
+        <p>Espresso + susu + gula aren asli. Manisnya pas, energinya dapet, ini yang bikin orang balik lagi ke Latin.</p>
+        <div class="card-bottom"><span class="price">Rp 20.000</span><button class="add" onclick="window.open('https://wa.me/6283898071639?text=Halo Latin, mau pesan Latin Aren (Latin Energy Series)')">Pesan →</button></div>
       </div>
     </div>
-
     <div class="card">
-      <img src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=800&q=80" alt="Americano">
+      <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=800&q=80" alt="Latin Aren Strong">
       <div class="card-body">
-        <h3>Classic Americano</h3>
-        <p>Buat yang suka pahit, bold, dan gak neko-neko.</p>
-        <div class="card-bottom"><span class="price">Rp 15.000</span><button class="add" onclick="window.open('https://wa.me/6285795894122?text=Halo Latin, mau pesan Americano')">Pesan</button></div>
+        <span class="tag">DOUBLE SHOT</span>
+        <h3>Latin Aren Strong</h3>
+        <p>Versi lebih nendang dari Latin Aren. Double espresso buat yang paginya bener-bener berat.</p>
+        <div class="card-bottom"><span class="price">Rp 24.000</span><button class="add" onclick="window.open('https://wa.me/6283898071639?text=Halo Latin, mau pesan Latin Aren Strong')">Pesan →</button></div>
       </div>
     </div>
-
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=800&q=80" alt="Latin Aren Americano">
+      <div class="card-body">
+        <span class="tag">LOW SUGAR</span>
+        <h3>Latin Aren Americano</h3>
+        <p>Americano + sentuhan aren. Pahitnya dapet, manisnya tipis. Buat yang mau energi tanpa terlalu manis.</p>
+        <div class="card-bottom"><span class="price">Rp 18.000</span><button class="add" onclick="window.open('https://wa.me/6283898071639?text=Halo Latin, mau pesan Latin Aren Americano')">Pesan →</button></div>
+      </div>
+    </div>
   </div>
 </section>
 
-<section class="section" id="about">
-  <div class="about">
-    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=900&q=80" alt="Latin Cafe">
-    <div class="about-text">
-      <h2>More Than Just Coffee</h2>
-      <p style="margin-top:15px; line-height:1.7; color:#555;">Latin bukan cuma tempat ngopi. Ini tempat lo ngerjain tugas, nongkrong sama temen, atau sekedar kabur bentar dari rutinitas. Kopi diracik manual, tempatnya dibikin senyaman mungkin.</p>
-      <p style="margin-top:15px; font-weight:bold;">📍 Tasikmalaya, Jawa Barat<br>🕐 07.00 - 23.00 Setiap Hari</p>
-    </div>
+<!-- LOKASI & JAM -->
+<section class="section" id="visit" style="padding-top:0">
+  <div class="eyebrow">VISIT US</div>
+  <h2>Ketemu di Kampus, Yuk Berlayar</h2>
+  <p class="sub">Tempat isi energi sebelum kelas, sebelum kerja, sebelum presentasi.</p>
+  <div class="info">
+    <div class="info-box"><h3>📍 Lokasi</h3><p><b>Fakultas Ekonomi dan Bisnis,<br>Universitas Indonesia, Depok</b><br><br>Coffee • Rice Bowl • Pao<br>@latincoffeebrunch di Instagram</p></div>
+    <div class="info-box"><h3>🕐 Jam Operasional</h3><p><b>Senin - Jumat:</b> 07.00 - 18.00 WIB<br><b>Sabtu:</b> 07.00 - 15.00 WIB<br><b>Minggu:</b> Libur / Tutup<br><br>Datang pagi, pulang produktif.</p></div>
+    <div class="info-box"><h3>💬 Order & Tanya</h3><p>Chat aja, jangan malu-malu.<br><br><a href="https://wa.me/6283898071639" style="color:#0A1EB5;font-weight:900;font-size:17px;">+62 838-9807-1639 →</a><br><br>Fast response di jam operasional.</p></div>
   </div>
 </section>
 
 <footer>
-  <h2 style="letter-spacing:5px;">LATIN.</h2>
-  <p style="margin:10px 0;">Kopi enak, gak harus mahal.</p>
-  <a href="https://wa.me/6285795894122">Chat WhatsApp →</a>
-  <p style="margin-top:20px; opacity:0.5; font-size:13px;">© 2026 Latin Coffee. All rights reserved.</p>
+  <div class="logo" style="font-size:30px">⛵ LATIN<small style="color:#FFD9C0">COFFEE & BRUNCH</small></div>
+  <p style="margin:16px 0;opacity:.9">Sail Into The Flavour • Latte Indonesia</p>
+  <a href="https://wa.me/6283898071639">Chat WhatsApp: +62 838-9807-1639 →</a>
+  <p style="margin-top:20px;opacity:.6;font-size:13px">FEB UI, Depok • © 2026 Latin Coffee and Brunch</p>
 </footer>
 
 </body>
