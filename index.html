@@ -321,6 +321,38 @@ geser.addEventListener('touchstart', () => clearInterval(autoGeser));
   <a href="https://wa.me/6283898071639">Chat WhatsApp: +62 838-9807-1639 →</a>
   <p style="margin-top:20px;opacity:.6;font-size:13px">FEB UI, Depok • © 2026 Latin Coffee and Brunch</p>
 </footer>
+<style>
+.menu-badge{
+  display:inline-block !important;
+  padding:9px 18px !important;
+  border:1.5px solid #1D2ED6 !important;
+  border-radius:999px !important;
+  background:#FFFFFF !important;
+  color:#1D2ED6 !important;
+  font-weight:700 !important;
+  text-decoration:none !important;
+  transition:background .35s ease,color .35s ease !important;
+}
+@keyframes menuLatinPelan{
+  0%{transform:translateY(0) scale(1.05)}
+  50%{transform:translateY(-4px) scale(1.07)}
+  100%{transform:translateY(0) scale(1.05)}
+}
+.menu-badge:hover{
+  background:#1D2ED6 !important;
+  color:#FFFFFF !important;
+  animation:menuLatinPelan 1.4s ease-in-out infinite;
+}
+@media(max-width:900px){.menu-badge{padding:7px 12px !important;font-size:13px}}
+</style>
 
+<script>
+const menuLatin = ["Filosofi", "Latin Energy Series", "About Brand", "Visit Us"];
+document.querySelectorAll("nav a, header a").forEach((link) => {
+  if (menuLatin.includes(link.textContent.trim())) {
+    link.classList.add("menu-badge");
+  }
+});
+</script>
 </body>
 </html>
