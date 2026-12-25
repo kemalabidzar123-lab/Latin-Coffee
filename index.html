@@ -354,5 +354,41 @@ document.querySelectorAll("nav a, header a").forEach((link) => {
   }
 });
 </script>
+<style>
+@keyframes perahuNgambang{
+  0%{transform:translateY(0) rotate(-2deg)}
+  25%{transform:translateY(-10px) rotate(1deg)}
+  50%{transform:translateY(-14px) rotate(2.5deg)}
+  75%{transform:translateY(-6px) rotate(-1deg)}
+  100%{transform:translateY(0) rotate(-2deg)}
+}
+.perahu-ngambang{
+  animation:perahuNgambang 4.5s ease-in-out infinite;
+  transform-origin:50% 85%;
+  will-change:transform;
+}
+.perahu-kecil{
+  animation-duration:3.5s;
+}
+</style>
+
+<script>
+// Cari semua gambar logo perahu
+document.querySelectorAll("img").forEach((img) => {
+  const info = (img.alt + " " + img.src).toLowerCase();
+  if (info.includes("logo") || info.includes("perahu") || info.includes("boat") || info.includes("latin")) {
+    img.classList.add("perahu-ngambang");
+    if (img.getBoundingClientRect().width < 90) img.classList.add("perahu-kecil");
+  }
+});
+
+// Kalo perahu gedenya bentuk SVG, bukan gambar
+document.querySelectorAll("section, div").forEach((el) => {
+  if (el.textContent.includes("PERAHU KERTAS")) {
+    const svg = el.querySelector("svg");
+    if (svg) svg.classList.add("perahu-ngambang");
+  }
+});
+</script>
 </body>
 </html>
