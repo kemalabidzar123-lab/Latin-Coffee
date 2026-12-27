@@ -16,13 +16,10 @@
 html{scroll-behavior:smooth}
 body{background:#fff;color:var(--blue);overflow-x:hidden}
 a{text-decoration:none}
-
-/* FADE IN HALUS, SWIPE UP / SWIPE DOWN */
 .reveal{opacity:0;transform:translate3d(0,34px,0);transition:opacity .85s cubic-bezier(.22,.61,.36,1),transform .85s cubic-bezier(.22,.61,.36,1);will-change:opacity,transform}
 .reveal.from-top{transform:translate3d(0,-34px,0)}
 .reveal.in{opacity:1;transform:translate3d(0,0,0)}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
-
 nav{position:fixed;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:14px 36px;background:rgba(255,255,255,.96);box-shadow:0 2px 15px rgba(10,30,181,.08);z-index:100}
 .logo{display:flex;align-items:center;gap:10px;color:var(--blue);font-family:'Archivo Black',sans-serif;font-size:24px;letter-spacing:4px}
 .logo small{display:block;font-family:'Poppins',sans-serif;font-size:8px;letter-spacing:3px;font-weight:800}
@@ -30,10 +27,8 @@ nav .links{display:flex;align-items:center;gap:10px}
 nav .links a{color:var(--blue);font-weight:700;font-size:13px;padding:9px 18px;border:1.5px solid #1D2ED6;border-radius:999px;background:#fff;transition:background .35s,color .35s,transform .35s}
 nav .links a:hover{background:#1D2ED6;color:#fff;transform:translateY(-2px)}
 nav .links a.btn-nav{background:var(--blue);color:#fff}
-
 .hero{background:radial-gradient(circle at 70% 20%,#0057D9 0%,#0A1EB5 55%,#070F7A 100%);color:#fff;padding:150px 24px 70px;text-align:center;overflow:hidden}
-.hero .label{font-weight:800;letter-spacing:3px;font-size:13px;opacity:.9}
-.hero h1{font-family:'Archivo Black',sans-serif;font-size:clamp(48px,9vw,96px);line-height:.95;letter-spacing:-1px;margin:22px 0 10px}
+.hero h1{font-family:'Archivo Black',sans-serif;font-size:clamp(48px,9vw,96px);line-height:.95;letter-spacing:-1px;margin:0 0 10px}
 .hero p{max-width:620px;margin:16px auto 0;line-height:1.7;opacity:.92}
 .journey{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin:38px auto 0;max-width:900px;align-items:center}
 .journey .pill{border:2px dashed rgba(255,255,255,.7);padding:14px 20px;border-radius:60px;font-weight:600;font-size:15px}
@@ -51,19 +46,16 @@ nav .links a.btn-nav{background:var(--blue);color:#fff}
 .btn-grabfood{background:#00B14F;display:inline-flex;align-items:center;gap:4px;font-weight:900;font-size:18px;letter-spacing:-.5px}
 .btn-grabfood .logo-grab-food{font-weight:600}
 .hero-foot{margin-top:42px;font-style:italic;opacity:.85;line-height:1.7}
-
 .section{max-width:1150px;margin:0 auto;padding:70px 20px}
 .eyebrow{text-align:center;color:var(--blue);font-weight:900;letter-spacing:4px;font-size:12px}
 .section h2{font-family:'Archivo Black',sans-serif;text-align:center;font-size:clamp(30px,5vw,44px);color:var(--blue);margin:12px 0 10px;line-height:1.1}
 .section .sub{text-align:center;color:#5A6B7D;max-width:650px;margin:0 auto 40px;line-height:1.7}
-
 .filosofi{background:var(--blue);color:#fff;border-radius:32px;padding:48px 28px;text-align:center}
 .filosofi .logo-big{width:300px;max-width:85%;margin:10px auto;display:block}
 .filosofi h3{font-family:'Archivo Black',sans-serif;font-size:clamp(28px,5vw,48px);letter-spacing:1px;margin:18px 0}
 .filosofi p{max-width:680px;margin:0 auto;line-height:1.8;opacity:.92}
 .filosofi .chips{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:26px}
 .filosofi .chips span{background:rgba(255,255,255,.15);padding:9px 16px;border-radius:30px;font-size:13px;font-weight:600}
-
 .nama{background:linear-gradient(180deg,#0A1EB5,#070F7A);color:#fff;border-radius:32px;padding:50px 28px;text-align:center}
 .nama .latin-big{font-family:'Archivo Black',sans-serif;font-size:clamp(70px,15vw,150px);line-height:.9;letter-spacing:6px}
 .nama .coffee-brunch{font-weight:800;letter-spacing:8px;font-size:clamp(14px,3vw,24px);margin-top:6px}
@@ -71,13 +63,14 @@ nav .links a.btn-nav{background:var(--blue);color:#fff}
 .nama p{max-width:700px;margin:0 auto;line-height:1.8;opacity:.92}
 .nama hr{border:none;border-top:1px solid rgba(255,255,255,.3);max-width:700px;margin:30px auto}
 .nama .closing{font-size:18px;line-height:1.7}
-
 .geser-wrap{position:relative}
-.geser-btn{display:flex;gap:10px;justify-content:flex-end;margin-bottom:6px}
-.geser-btn button{width:46px;height:46px;border-radius:50%;border:2px solid var(--blue);background:#fff;color:var(--blue);font-size:19px;font-weight:900;cursor:pointer;transition:.3s}
-.geser-btn button:hover{background:var(--blue);color:#fff;transform:translateY(-3px)}
-.geser-btn button:active{transform:scale(.93)}
-.geser{display:flex;gap:15px;overflow-x:auto;padding:20px 5px;scroll-snap-type:x mandatory;scrollbar-width:none;scroll-behavior:smooth}
+.slide-btn{position:absolute;top:50%;transform:translateY(-50%);z-index:5;width:52px;height:52px;border-radius:50%;border:none;background:#fff;color:var(--blue);cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(10,30,181,.25);transition:background .3s,color .3s,transform .3s}
+.slide-btn svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.slide-kiri{left:-14px}
+.slide-kanan{right:-14px}
+.slide-btn:hover{background:var(--blue);color:#fff;transform:translateY(-50%) scale(1.08)}
+.slide-btn:active{transform:translateY(-50%) scale(.94)}
+.geser{display:flex;gap:15px;overflow-x:auto;padding:20px 5px;scroll-snap-type:x proximity;scrollbar-width:none;scroll-behavior:smooth}
 .geser::-webkit-scrollbar{display:none}
 .card-seasonal{min-width:220px;max-width:220px;scroll-snap-align:start;background:#fff;border-radius:20px;padding:12px;box-shadow:0 4px 15px rgba(10,30,181,.12);position:relative;text-align:left;border:1px solid #EAF1FF;cursor:pointer}
 .card-seasonal img{width:100%;height:220px;object-fit:cover;border-radius:15px;display:block}
@@ -85,7 +78,6 @@ nav .links a.btn-nav{background:var(--blue);color:#fff}
 .card-seasonal h3{margin:10px 0 5px;color:var(--blue)}
 .card-seasonal p{margin:0 0 8px;color:#5A6B7D;font-size:14px}
 .card-seasonal b{color:var(--blue)}
-
 .energy-grid{display:flex;flex-wrap:wrap;gap:20px;justify-content:center}
 .card{background:#fff;width:330px;max-width:100%;border-radius:24px;overflow:hidden;box-shadow:0 14px 30px rgba(10,30,181,.12);border:1px solid #EAF1FF}
 .card.featured{border:3px solid var(--blue)}
@@ -100,19 +92,15 @@ nav .links a.btn-nav{background:var(--blue);color:#fff}
 .add{background:var(--blue);color:#fff;border:none;padding:10px 18px;border-radius:20px;font-weight:800;cursor:pointer;transition:transform .3s}
 .add:hover{transform:translateY(-3px) scale(1.06)}
 .add:active{transform:scale(.95)}
-
-/* menu diem, gerak pas cursor aja. reveal dipisah biar ga tabrakan sama hover */
 .card,.card-seasonal{transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,opacity .85s cubic-bezier(.22,.61,.36,1)}
 .card img,.card-seasonal img{transition:transform .45s cubic-bezier(.2,.8,.2,1)}
 .card.in:hover,.card-seasonal.in:hover{transform:translateY(-10px) scale(1.02);box-shadow:0 20px 38px rgba(10,30,181,.28)}
 .card:hover img,.card-seasonal:hover img{transform:scale(1.07)}
-
 .info{display:flex;gap:24px;flex-wrap:wrap;justify-content:center}
 .info-box{flex:1;min-width:260px;background:var(--light);border-radius:24px;padding:28px}
 .info-box h3{color:var(--blue);margin-bottom:12px}
 .info-box p{color:#344054;line-height:1.8;font-size:15px}
 .info-box b{color:var(--blue)}
-
 footer{background:var(--blue);color:#fff;text-align:center;padding:50px 20px}
 footer .logo{justify-content:center;color:#fff}
 .sosmed-footer{display:flex;gap:14px;justify-content:center;margin:6px 0}
@@ -120,15 +108,13 @@ footer .logo{justify-content:center;color:#fff}
 .sosmed-footer svg{width:25px;height:25px;fill:#fff}
 .sosmed-footer a:hover{transform:translateY(-5px);background:#fff}
 .sosmed-footer a:hover svg{fill:var(--blue)}
-
 @keyframes perahuNgambang{0%{transform:translateY(0) rotate(-2deg)}25%{transform:translateY(-10px) rotate(1deg)}50%{transform:translateY(-14px) rotate(2.5deg)}75%{transform:translateY(-6px) rotate(-1deg)}100%{transform:translateY(0) rotate(-2deg)}}
 .perahu-ngambang{animation:perahuNgambang 4.5s ease-in-out infinite;transform-origin:50% 85%}
 @media(max-width:900px){nav .links a{padding:7px 12px;font-size:12px}}
-@media(max-width:650px){nav{padding:12px 18px}nav .links{display:none}.journey .pill{font-size:13px}}
+@media(max-width:650px){nav{padding:12px 18px}nav .links{display:none}.journey .pill{font-size:13px}.slide-btn{width:44px;height:44px}.slide-kiri{left:2px}.slide-kanan{right:2px}}
 </style>
 </head>
 <body>
-
 <nav>
   <div class="logo">
     <svg width="46" height="30" viewBox="0 0 1000 600" fill="none"><g fill="#0A1EB5" stroke="white" stroke-width="16" stroke-linejoin="round"><polygon points="450,30 425,325 660,225"/><polygon points="110,290 425,325 320,185"/><polygon points="110,290 425,325 450,505 190,505"/><polygon points="425,325 660,225 890,210"/><polygon points="425,325 890,210 890,280"/><polygon points="425,325 890,280 800,505 450,505"/></g></svg>
@@ -141,7 +127,6 @@ footer .logo{justify-content:center;color:#fff}
 </nav>
 
 <header class="hero">
-  <div class="label reveal">TAGLINE</div>
   <h1 class="reveal">SAIL INTO<br>THE FLAVOUR</h1>
   <p class="reveal">Terinspirasi dari kesederhanaan origami, perahu kertas menjadi simbol perjalanan setiap hari:</p>
   <div class="journey reveal">
@@ -188,10 +173,8 @@ footer .logo{justify-content:center;color:#fff}
   <h2 class="reveal">MENU SEASONAL</h2>
   <p class="sub reveal">Geser buat liat yang lain →</p>
   <div class="geser-wrap reveal">
-    <div class="geser-btn">
-      <button id="geserKiri" aria-label="Geser kiri">←</button>
-      <button id="geserKanan" aria-label="Geser kanan">→</button>
-    </div>
+    <button class="slide-btn slide-kiri" id="geserKiri" aria-label="Geser kiri"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button class="slide-btn slide-kanan" id="geserKanan" aria-label="Geser kanan"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
     <div class="geser" id="geserSeasonal">
       <div class="card-seasonal reveal"><img src="matcha.jpeg" alt="Matcha Berry"><span class="badge">SEASONAL</span><h3>Matcha Berry</h3><p>Matcha pure ketemu cream berry.</p><b>Rp 25.000</b></div>
       <div class="card-seasonal reveal"><img src="choco.jpeg" alt="Choco Berry"><span class="badge">SEASONAL</span><h3>Choco Berry</h3><p>Coklat pekat, cream berry di atas.</p><b>Rp 25.000</b></div>
@@ -208,24 +191,9 @@ footer .logo{justify-content:center;color:#fff}
   <h2 class="reveal">LATIN ENERGY SERIES</h2>
   <p class="sub reveal">Buat yang butuh energi buat berlayar dari pagi sampai sore. Ini line andalan Latin.</p>
   <div class="energy-grid">
-    <div class="card featured reveal">
-      <img src="aren.jpeg" alt="Latin Aren Latte">
-      <div class="card-body"><span class="tag gold">★ BEST SELLER • SIGNATURE</span><h3>Latin Aren Latte</h3>
-      <p>Espresso + susu + gula aren asli. Manisnya pas, energinya dapet, ini yang bikin orang balik lagi ke Latin.</p>
-      <div class="card-bottom"><span class="price">Rp 25.000</span><button class="add" onclick="window.open('https://wa.me/6283898071639?text=Halo Latin, mau pesan Latin Aren Latte (Latin Energy Series)')">Pesan</button></div></div>
-    </div>
-    <div class="card reveal">
-      <img src="amer.jpeg" alt="Classic Americano">
-      <div class="card-body"><span class="tag">DOUBLE SHOT</span><h3>Classic Americano</h3>
-      <p>Versi lebih nendang dari segala kopi. Double espresso buat yang paginya bener-bener berat.</p>
-      <div class="card-bottom"><span class="price">Rp 27.000</span><button class="add" onclick="window.open('https://wa.me/6283898071639?text=Halo Latin, mau pesan Classic Americano')">Pesan</button></div></div>
-    </div>
-    <div class="card reveal">
-      <img src="sweet lemon.jpeg" alt="Sweet Lemon Americano">
-      <div class="card-body"><span class="tag">BLACK SERIES</span><h3>Sweet Lemon Americano</h3>
-      <p>Americano + sentuhan lemon. Pahitnya dapet, manisnya lemon. Buat yang mau energi bersama flavour.</p>
-      <div class="card-bottom"><span class="price">Rp 18.000</span><button class="add" onclick="window.open('https://wa.me/6283898071639?text=Halo Latin, mau pesan Sweet Lemon Americano')">Pesan</button></div></div>
-    </div>
+    <div class="card featured reveal"><img src="aren.jpeg" alt="Latin Aren Latte"><div class="card-body"><span class="tag gold">★ BEST SELLER • SIGNATURE</span><h3>Latin Aren Latte</h3><p>Espresso + susu + gula aren asli. Manisnya pas, energinya dapet, ini yang bikin orang balik lagi ke Latin.</p><div class="card-bottom"><span class="price">Rp 25.000</span><button class="add" onclick="window.open('https://wa.me/6283898071639?text=Halo Latin, mau pesan Latin Aren Latte (Latin Energy Series)')">Pesan</button></div></div></div>
+    <div class="card reveal"><img src="amer.jpeg" alt="Classic Americano"><div class="card-body"><span class="tag">DOUBLE SHOT</span><h3>Classic Americano</h3><p>Versi lebih nendang dari segala kopi. Double espresso buat yang paginya bener-bener berat.</p><div class="card-bottom"><span class="price">Rp 27.000</span><button class="add" onclick="window.open('https://wa.me/6283898071639?text=Halo Latin, mau pesan Classic Americano')">Pesan</button></div></div></div>
+    <div class="card reveal"><img src="sweet lemon.jpeg" alt="Sweet Lemon Americano"><div class="card-body"><span class="tag">BLACK SERIES</span><h3>Sweet Lemon Americano</h3><p>Americano + sentuhan lemon. Pahitnya dapet, manisnya lemon. Buat yang mau energi bersama flavour.</p><div class="card-bottom"><span class="price">Rp 18.000</span><button class="add" onclick="window.open('https://wa.me/6283898071639?text=Halo Latin, mau pesan Sweet Lemon Americano')">Pesan</button></div></div></div>
   </div>
 </section>
 
@@ -255,24 +223,55 @@ footer .logo{justify-content:center;color:#fff}
 </footer>
 
 <script>
-// button slide seasonal
+// slide seasonal muter terus, ga buntu
 const geser=document.getElementById('geserSeasonal');
+const kartuAsli=[...geser.children];
+kartuAsli.slice().reverse().forEach(k=>{
+  const c=k.cloneNode(true);
+  c.classList.remove('reveal');c.classList.add('in');
+  geser.prepend(c);
+});
+kartuAsli.forEach(k=>{
+  const c=k.cloneNode(true);
+  c.classList.remove('reveal');c.classList.add('in');
+  geser.append(c);
+});
+function lebarSet(){return kartuAsli.reduce((t,k)=>t+k.offsetWidth+15,0)}
+function keTengah(){
+  geser.style.scrollBehavior='auto';
+  geser.scrollLeft=lebarSet();
+  requestAnimationFrame(()=>geser.style.scrollBehavior='smooth');
+}
+keTengah();
+window.addEventListener('load',keTengah);
+let lagiLompat=false;
+geser.addEventListener('scroll',()=>{
+  if(lagiLompat) return;
+  const set=lebarSet();
+  if(geser.scrollLeft<set*0.5 || geser.scrollLeft>set*1.5){
+    lagiLompat=true;
+    geser.style.scrollBehavior='auto';
+    geser.scrollLeft+=geser.scrollLeft<set?set:-set;
+    requestAnimationFrame(()=>{
+      geser.style.scrollBehavior='smooth';
+      lagiLompat=false;
+    });
+  }
+},{passive:true});
 document.getElementById('geserKiri').addEventListener('click',()=>geser.scrollBy({left:-470,behavior:'smooth'}));
 document.getElementById('geserKanan').addEventListener('click',()=>geser.scrollBy({left:470,behavior:'smooth'}));
 
-// fade in halus: scroll turun = swipe up, scroll naik = swipe down
-let lastY=window.scrollY, arahTurun=true, ticking=false;
+// fade in halus, swipe up pas scroll turun, swipe down pas scroll naik
+let lastY=window.scrollY,arahTurun=true,ticking=false;
 window.addEventListener('scroll',()=>{
   if(ticking) return;
   ticking=true;
   requestAnimationFrame(()=>{
     const y=window.scrollY;
     if(Math.abs(y-lastY)>4) arahTurun=y>lastY;
-    lastY=y;
-    ticking=false;
+    lastY=y;ticking=false;
   });
 },{passive:true});
-
 const io=new IntersectionObserver((entries)=>{
   entries.forEach((e,i)=>{
     if(!e.isIntersecting) return;
@@ -286,7 +285,6 @@ const io=new IntersectionObserver((entries)=>{
     io.unobserve(el);
   });
 },{threshold:.12,rootMargin:'0px 0px -40px 0px'});
-
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 </script>
 </body>
