@@ -1,135 +1,109 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <title>Latin Coffee UI Depok | Cafe Dekat UI Buat Nugas & Nongkrong</title>
-  <meta name="description" content="Latin Coffee dekat Universitas Indonesia, Depok. Lihat menu & harga. Nyaman buat nugas, diskusi kelompok, WiFi kenceng dan banyak colokan.">
-  <meta name="keywords" content="cafe dekat ui, cafe kukusan, latin coffee ui, cafe buat nugas depok, cafe mahasiswa ui">
-  
-  <meta property="og:title" content="Latin Coffee UI Depok">
-  <meta property="og:description" content="Cafe dekat UI buat nugas. Lihat menu dan order langsung dari web.">
-  <meta property="og:image" content="https://web-lo.vercel.app/foto-latin.jpg">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>LATIN — Coffee & Brunch | Latte Indonesia</title>
+<title>Latin Coffee UI Depok | Cafe Dekat UI Buat Nugas &amp; Nongkrong</title>
+<meta name="description" content="Latin Coffee dekat Universitas Indonesia, Depok. Lihat menu &amp; harga. Nyaman buat nugas, diskusi kelompok, WiFi kenceng dan banyak colokan.">
+<meta name="keywords" content="cafe dekat ui, cafe kukusan, latin coffee ui, cafe buat nugas depok, cafe mahasiswa ui">
+<meta property="og:title" content="Latin Coffee UI Depok">
+<meta property="og:description" content="Cafe dekat UI buat nugas. Lihat menu dan order langsung dari web.">
+<meta property="og:image" content="https://web-lo.vercel.app/foto-latin.jpg">
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Poppins:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-  *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
-  body{background:#fff;color:#0A1EB5}
-  :root{--blue:#0A1EB5;--blue2:#0038C8;--blue3:#0057D9;--light:#EAF1FF;--peach:#FFD9C0}
-  a{text-decoration:none}
-
-  /* NAVBAR */
-  nav{position:fixed;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:14px 36px;background:rgba(255,255,255,.96);box-shadow:0 2px 15px rgba(10,30,181,.08);z-index:100}
-  .logo{display:flex;align-items:center;gap:10px;color:var(--blue);font-family:'Archivo Black',sans-serif;font-size:24px;letter-spacing:4px}
-  .logo small{display:block;font-family:'Poppins',sans-serif;font-size:8px;letter-spacing:3px;font-weight:800}
-  nav .links a{margin-left:26px;color:var(--blue);font-weight:700;font-size:13px}
-  .btn-nav{background:var(--blue);color:#fff!important;padding:11px 22px;border-radius:30px}
-
-  /* HERO */
-  .hero{background:radial-gradient(circle at 70% 20%, #0057D9 0%, #0A1EB5 55%, #070F7A 100%);color:#fff;padding:150px 24px 70px;text-align:center;position:relative;overflow:hidden}
-  .hero .label{font-weight:800;letter-spacing:3px;font-size:13px;opacity:.9}
-  .hero h1{font-family:'Archivo Black',sans-serif;font-size:clamp(48px,9vw,96px);line-height:.95;letter-spacing:-1px;margin:22px 0 10px}
-  .boats{font-size:42px;letter-spacing:10px;margin:6px 0}
-  .hero p{max-width:620px;margin:16px auto 0;line-height:1.7;opacity:.92}
-  .journey{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin:38px auto 0;max-width:900px;align-items:center}
-  .journey .pill{border:2px dashed rgba(255,255,255,.7);padding:14px 20px;border-radius:60px;font-weight:600;font-size:15px}
-  .journey .arrow{font-size:20px}
-  .hero-cta{margin-top:36px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-  .hero-cta a{padding:15px 28px;border-radius:30px;font-weight:800;font-size:14px}
-  .btn-white{background:#fff;color:var(--blue)} .btn-ghost{border:2px solid #fff;color:#fff}
-  .hero-foot{margin-top:42px;font-style:italic;opacity:.85;line-height:1.7}
-
-  .section{max-width:1150px;margin:0 auto;padding:70px 20px}
-  .eyebrow{text-align:center;color:var(--blue);font-weight:900;letter-spacing:4px;font-size:12px}
-  .section h2{font-family:'Archivo Black',sans-serif;text-align:center;font-size:clamp(30px,5vw,44px);color:var(--blue);margin:12px 0 10px;line-height:1.1}
-  .section .sub{text-align:center;color:#5A6B7D;max-width:650px;margin:0 auto 40px;line-height:1.7}
-
-  /* FILOSOFI LOGO */
-  .filosofi{background:var(--blue);color:#fff;border-radius:32px;padding:48px 28px;text-align:center}
-  .filosofi .logo-big{width:300px;max-width:85%;margin:10px auto;display:block}
-  .filosofi h3{font-family:'Archivo Black',sans-serif;font-size:clamp(28px,5vw,48px);letter-spacing:1px;margin:18px 0}
-  .filosofi p{max-width:680px;margin:0 auto;line-height:1.8;opacity:.92}
-  .filosofi .chips{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:26px}
-  .filosofi .chips span{background:rgba(255,255,255,.15);padding:9px 16px;border-radius:30px;font-size:13px;font-weight:600}
-
-  /* FILOSOFI NAMA */
-  .nama{background:linear-gradient(180deg,#0A1EB5,#070F7A);color:#fff;border-radius:32px;padding:50px 28px;text-align:center}
-  .nama .latin-big{font-family:'Archivo Black',sans-serif;font-size:clamp(70px,15vw,150px);line-height:.9;letter-spacing:6px}
-  .nama .coffee-brunch{font-weight:800;letter-spacing:8px;font-size:clamp(14px,3vw,24px);margin-top:6px}
-  .nama .latte-id{font-family:'Archivo Black',sans-serif;font-size:clamp(24px,5vw,44px);letter-spacing:4px;color:var(--peach);margin:28px 0 14px}
-  .nama p{max-width:700px;margin:0 auto;line-height:1.8;opacity:.92}
-  .nama hr{border:none;border-top:1px solid rgba(255,255,255,.3);max-width:700px;margin:30px auto}
-  .nama .closing{font-size:18px;line-height:1.7}
-
-  /* LATIN ENERGY SERIES */
-  .energy-grid{display:flex;flex-wrap:wrap;gap:20px;justify-content:center}
-  .card{background:#fff;width:330px;border-radius:24px;overflow:hidden;box-shadow:0 14px 30px rgba(10,30,181,.12);transition:.3s;border:1px solid #EAF1FF}
-  .card:hover{transform:translateY(-8px)}
-  .card.featured{border:3px solid var(--blue)}
-  .card img{width:100%;height:220px;object-fit:cover}
-  .card-body{padding:20px}
-  .tag{display:inline-block;background:var(--blue);color:#fff;font-size:11px;font-weight:900;padding:6px 12px;border-radius:20px;letter-spacing:1px}
-  .tag.gold{background:#FF8A00}
-  .card-body h3{font-size:21px;color:var(--blue);margin:10px 0 6px}
-  .card-body p{color:#5A6B7D;font-size:14px;line-height:1.6;margin-bottom:16px}
-  .card-bottom{display:flex;justify-content:space-between;align-items:center}
-  .price{font-weight:900;font-size:18px;color:var(--blue)}
-  .add{background:var(--blue);color:#fff;border:none;padding:10px 18px;border-radius:20px;font-weight:800;cursor:pointer}
-
-  /* LOKASI & JAM */
-  .info{display:flex;gap:24px;flex-wrap:wrap;justify-content:center}
-  .info-box{flex:1;min-width:260px;background:var(--light);border-radius:24px;padding:28px}
-  .info-box h3{color:var(--blue);margin-bottom:12px}
-  .info-box p{color:#344054;line-height:1.8;font-size:15px}
-  .info-box b{color:var(--blue)}
-
-  footer{background:var(--blue);color:#fff;text-align:center;padding:50px 20px}
-  footer .logo{justify-content:center;color:#fff}
-  footer a{color:#fff;font-weight:800}
-  @media(max-width:650px){nav{padding:12px 18px}nav .links{display:none}.journey .pill{font-size:13px}}
-  .menu-card,.menu-card img,.menu-card button{
-  animation:none;
-}
-.menu-card{
-  transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s;
-}
-.menu-card img{
-  transition:transform .45s cubic-bezier(.2,.8,.2,1);
-}
-.menu-card:hover{
-  transform:translateY(-8px);
-  box-shadow:0 20px 36px rgba(0,0,0,.35);
-}
-.menu-card:hover img{
-  transform:scale(1.07) rotate(-1deg);
-}
-.menu-card button{
-  transition:transform .3s,background .3s;
-}
-.menu-card button:hover{
-  transform:translateY(-3px) scale(1.05);
-}
-.menu-card button:active{
-  transform:scale(.96);
-}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+:root{--blue:#0A1EB5;--blue2:#0038C8;--blue3:#0057D9;--light:#EAF1FF;--peach:#FFD9C0}
+body{background:#fff;color:var(--blue)}
+a{text-decoration:none}
+nav{position:fixed;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:14px 36px;background:rgba(255,255,255,.96);box-shadow:0 2px 15px rgba(10,30,181,.08);z-index:100}
+.logo{display:flex;align-items:center;gap:10px;color:var(--blue);font-family:'Archivo Black',sans-serif;font-size:24px;letter-spacing:4px}
+.logo small{display:block;font-family:'Poppins',sans-serif;font-size:8px;letter-spacing:3px;font-weight:800}
+nav .links{display:flex;align-items:center;gap:10px}
+nav .links a{color:var(--blue);font-weight:700;font-size:13px;padding:9px 18px;border:1.5px solid #1D2ED6;border-radius:999px;background:#fff;transition:background .35s,color .35s,transform .35s}
+nav .links a:hover{background:#1D2ED6;color:#fff;transform:translateY(-2px)}
+nav .links a.btn-nav{background:var(--blue);color:#fff}
+.hero{background:radial-gradient(circle at 70% 20%,#0057D9 0%,#0A1EB5 55%,#070F7A 100%);color:#fff;padding:150px 24px 70px;text-align:center;overflow:hidden}
+.hero .label{font-weight:800;letter-spacing:3px;font-size:13px;opacity:.9}
+.hero h1{font-family:'Archivo Black',sans-serif;font-size:clamp(48px,9vw,96px);line-height:.95;letter-spacing:-1px;margin:22px 0 10px}
+.hero p{max-width:620px;margin:16px auto 0;line-height:1.7;opacity:.92}
+.journey{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin:38px auto 0;max-width:900px;align-items:center}
+.journey .pill{border:2px dashed rgba(255,255,255,.7);padding:14px 20px;border-radius:60px;font-weight:600;font-size:15px}
+.journey .arrow{font-size:20px}
+.hero-cta{margin-top:36px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.hero-cta a{padding:15px 28px;border-radius:30px;font-weight:800;font-size:14px;transition:transform .3s}
+.hero-cta a:hover{transform:translateY(-4px)}
+.btn-white{background:#fff;color:var(--blue)}
+.btn-ghost{border:2px solid #fff;color:#fff}
+.online-food{margin-top:16px;display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;color:#fff;font-weight:700;font-size:14px}
+.online-food a{padding:12px 24px;border-radius:30px;font-weight:800;font-size:14px;color:#fff;transition:transform .3s,box-shadow .3s}
+.online-food a:hover{transform:translateY(-4px);box-shadow:0 12px 25px rgba(0,0,0,.25)}
+.btn-gofood{background:#00AA13}
+.btn-grabfood{background:#00B14F}
+.hero-foot{margin-top:42px;font-style:italic;opacity:.85;line-height:1.7}
+.section{max-width:1150px;margin:0 auto;padding:70px 20px}
+.eyebrow{text-align:center;color:var(--blue);font-weight:900;letter-spacing:4px;font-size:12px}
+.section h2{font-family:'Archivo Black',sans-serif;text-align:center;font-size:clamp(30px,5vw,44px);color:var(--blue);margin:12px 0 10px;line-height:1.1}
+.section .sub{text-align:center;color:#5A6B7D;max-width:650px;margin:0 auto 40px;line-height:1.7}
+.filosofi{background:var(--blue);color:#fff;border-radius:32px;padding:48px 28px;text-align:center}
+.filosofi .logo-big{width:300px;max-width:85%;margin:10px auto;display:block}
+.filosofi h3{font-family:'Archivo Black',sans-serif;font-size:clamp(28px,5vw,48px);letter-spacing:1px;margin:18px 0}
+.filosofi p{max-width:680px;margin:0 auto;line-height:1.8;opacity:.92}
+.filosofi .chips{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.filosofi .chips span{background:rgba(255,255,255,.15);padding:9px 16px;border-radius:30px;font-size:13px;font-weight:600}
+.nama{background:linear-gradient(180deg,#0A1EB5,#070F7A);color:#fff;border-radius:32px;padding:50px 28px;text-align:center}
+.nama .latin-big{font-family:'Archivo Black',sans-serif;font-size:clamp(70px,15vw,150px);line-height:.9;letter-spacing:6px}
+.nama .coffee-brunch{font-weight:800;letter-spacing:8px;font-size:clamp(14px,3vw,24px);margin-top:6px}
+.nama .latte-id{font-family:'Archivo Black',sans-serif;font-size:clamp(24px,5vw,44px);letter-spacing:4px;color:var(--peach);margin:28px 0 14px}
+.nama p{max-width:700px;margin:0 auto;line-height:1.8;opacity:.92}
+.nama hr{border:none;border-top:1px solid rgba(255,255,255,.3);max-width:700px;margin:30px auto}
+.nama .closing{font-size:18px;line-height:1.7}
+.geser{display:flex;gap:15px;overflow-x:auto;padding:20px 5px;scroll-snap-type:x mandatory;scrollbar-width:none}
+.geser::-webkit-scrollbar{display:none}
+.card-seasonal{min-width:220px;max-width:220px;scroll-snap-align:start;background:#fff;border-radius:20px;padding:12px;box-shadow:0 4px 15px rgba(10,30,181,.12);position:relative;text-align:left;border:1px solid #EAF1FF;cursor:pointer}
+.card-seasonal img{width:100%;height:220px;object-fit:cover;border-radius:15px;display:block}
+.badge{position:absolute;top:22px;left:22px;background:var(--blue);color:#fff;font-size:11px;font-weight:900;padding:5px 10px;border-radius:20px;z-index:2}
+.card-seasonal h3{margin:10px 0 5px;color:var(--blue)}
+.card-seasonal p{margin:0 0 8px;color:#5A6B7D;font-size:14px}
+.card-seasonal b{color:var(--blue)}
+.energy-grid{display:flex;flex-wrap:wrap;gap:20px;justify-content:center}
+.card{background:#fff;width:330px;max-width:100%;border-radius:24px;overflow:hidden;box-shadow:0 14px 30px rgba(10,30,181,.12);border:1px solid #EAF1FF}
+.card.featured{border:3px solid var(--blue)}
+.card img{width:100%;height:220px;object-fit:cover;display:block}
+.card-body{padding:20px}
+.tag{display:inline-block;background:var(--blue);color:#fff;font-size:11px;font-weight:900;padding:6px 12px;border-radius:20px;letter-spacing:1px}
+.tag.gold{background:#FF8A00}
+.card-body h3{font-size:21px;color:var(--blue);margin:10px 0 6px}
+.card-body p{color:#5A6B7D;font-size:14px;line-height:1.6;margin-bottom:16px}
+.card-bottom{display:flex;justify-content:space-between;align-items:center}
+.price{font-weight:900;font-size:18px;color:var(--blue)}
+.add{background:var(--blue);color:#fff;border:none;padding:10px 18px;border-radius:20px;font-weight:800;cursor:pointer}
+/* menu diem, gerak pas cursor aja */
+.card,.card-seasonal{transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.card img,.card-seasonal img{transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.card:hover,.card-seasonal:hover{transform:translateY(-10px) scale(1.02);box-shadow:0 20px 38px rgba(10,30,181,.28)}
+.card:hover img,.card-seasonal:hover img{transform:scale(1.07)}
+.card button.add{transition:transform .3s}
+.card button.add:hover{transform:translateY(-3px) scale(1.06)}
+.card button.add:active{transform:scale(.95)}
+.info{display:flex;gap:24px;flex-wrap:wrap;justify-content:center}
+.info-box{flex:1;min-width:260px;background:var(--light);border-radius:24px;padding:28px}
+.info-box h3{color:var(--blue);margin-bottom:12px}
+.info-box p{color:#344054;line-height:1.8;font-size:15px}
+.info-box b{color:var(--blue)}
+footer{background:var(--blue);color:#fff;text-align:center;padding:50px 20px}
+footer .logo{justify-content:center;color:#fff}
+footer a{color:#fff;font-weight:800}
+@keyframes perahuNgambang{0%{transform:translateY(0) rotate(-2deg)}25%{transform:translateY(-10px) rotate(1deg)}50%{transform:translateY(-14px) rotate(2.5deg)}75%{transform:translateY(-6px) rotate(-1deg)}100%{transform:translateY(0) rotate(-2deg)}}
+.perahu-ngambang{animation:perahuNgambang 4.5s ease-in-out infinite;transform-origin:50% 85%}
+@media(max-width:900px){nav .links a{padding:7px 12px;font-size:12px}}
+@media(max-width:650px){nav{padding:12px 18px}nav .links{display:none}.journey .pill{font-size:13px}}
 </style>
 </head>
 <body>
-
 <nav>
   <div class="logo">
-    <!-- LOGO PERAHU KERTAS - VERSI BIRU (karena background putih) -->
-    <svg width="46" height="30" viewBox="0 0 1000 600" fill="none">
-      <g fill="#0A1EB5" stroke="white" stroke-width="16" stroke-linejoin="round">
-        <polygon points="450,30 425,325 660,225"/>
-        <polygon points="110,290 425,325 320,185"/>
-        <polygon points="110,290 425,325 450,505 190,505"/>
-        <polygon points="425,325 660,225 890,210"/>
-        <polygon points="425,325 890,210 890,280"/>
-        <polygon points="425,325 890,280 800,505 450,505"/>
-      </g>
-    </svg>
-    <div>LATIN<small>COFFEE & BRUNCH</small></div>
+    <svg width="46" height="30" viewBox="0 0 1000 600" fill="none"><g fill="#0A1EB5" stroke="white" stroke-width="16" stroke-linejoin="round"><polygon points="450,30 425,325 660,225"/><polygon points="110,290 425,325 320,185"/><polygon points="110,290 425,325 450,505 190,505"/><polygon points="425,325 660,225 890,210"/><polygon points="425,325 890,210 890,280"/><polygon points="425,325 890,280 800,505 450,505"/></g></svg>
+    <div>LATIN<small>COFFEE &amp; BRUNCH</small></div>
   </div>
   <div class="links">
     <a href="#filosofi">Filosofi</a>
@@ -154,35 +128,17 @@
     <a href="https://wa.me/6283898071639" class="btn-ghost">Chat WhatsApp →</a>
   </div>
   <div class="online-food">
-  <span>Order Online:</span>
-  <a href="https://gofood.co.id" target="_blank" class="btn-gofood">🟢 GoFood</a>
-  <a href="https://food.grab.com/id/en/" target="_blank" class="btn-grabfood">🟢 GrabFood</a>
-</div>
-
-<style>
-.online-food{margin-top:16px;display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;color:#fff;font-weight:700;font-size:14px}
-.online-food a{padding:12px 24px;border-radius:30px;font-weight:800;font-size:14px;color:#fff;transition:transform .3s ease, box-shadow .3s ease}
-.online-food a:hover{transform:translateY(-4px);box-shadow:0 12px 25px rgba(0,0,0,.25)}
-.btn-gofood{background:#00AA13}
-.btn-grabfood{background:#00B14F}
-</style>
+    <span>Order Online:</span>
+    <a href="https://gofood.co.id" target="_blank" class="btn-gofood">GoFood</a>
+    <a href="https://food.grab.com/id/en/" target="_blank" class="btn-grabfood">GrabFood</a>
+  </div>
   <p class="hero-foot">Latin bukan sekadar tempat ngopi.<br>Ini tempatmu isi energi dan tarik nafas sebelum kembali berlayar.</p>
 </header>
 
 <section class="section" id="filosofi">
   <div class="filosofi">
     <div class="eyebrow" style="color:#FFD9C0">FILOSOFI LOGO</div>
-    <!-- LOGO PERAHU KERTAS - VERSI PUTIH (karena background biru) - INI YANG SAMA PERSIS KAYA GAMBAR LO -->
-    <svg class="logo-big" viewBox="0 0 1000 600" fill="none">
-      <g fill="white" stroke="#0A1EB5" stroke-width="16" stroke-linejoin="round">
-        <polygon points="450,30 425,325 660,225"/>
-        <polygon points="110,290 425,325 320,185"/>
-        <polygon points="110,290 425,325 450,505 190,505"/>
-        <polygon points="425,325 660,225 890,210"/>
-        <polygon points="425,325 890,210 890,280"/>
-        <polygon points="425,325 890,280 800,505 450,505"/>
-      </g>
-    </svg>
+    <svg class="logo-big perahu-ngambang" viewBox="0 0 1000 600" fill="none"><g fill="white" stroke="#0A1EB5" stroke-width="16" stroke-linejoin="round"><polygon points="450,30 425,325 660,225"/><polygon points="110,290 425,325 320,185"/><polygon points="110,290 425,325 450,505 190,505"/><polygon points="425,325 660,225 890,210"/><polygon points="425,325 890,210 890,280"/><polygon points="425,325 890,280 800,505 450,505"/></g></svg>
     <h3>PERAHU KERTAS</h3>
     <p>Sebagai simbol perjalanan Latin Coffee yang dimulai dengan kesederhanaan. Dengan harapan dapat tumbuh bersama penikmatnya ke arah yang lebih baik.</p>
     <div class="chips"><span>Sederhana</span><span>Perjalanan</span><span>Tumbuh Bersama</span></div>
@@ -193,101 +149,35 @@
   <div class="nama">
     <div class="eyebrow" style="color:#FFD9C0">FILOSOFI NAMA</div>
     <div class="latin-big">LATIN</div>
-    <div class="coffee-brunch">COFFEE & BRUNCH</div>
+    <div class="coffee-brunch">COFFEE &amp; BRUNCH</div>
     <div class="latte-id">LATTE INDONESIA</div>
     <p>Kenapa Latte Indonesia? Karena latte atau kopi susu sudah menjadi teman yang cukup dekat untuk masyarakat Indonesia dalam mengarungi kisahnya setiap hari.</p>
     <hr>
-    <p class="closing"><b>Latin Coffee & Brunch hadir bukan untuk jadi rumit.</b><br>Latin hadir menjadi teman setia untuk hari produktifmu.</p>
+    <p class="closing"><b>Latin Coffee &amp; Brunch hadir bukan untuk jadi rumit.</b><br>Latin hadir menjadi teman setia untuk hari produktifmu.</p>
+  </div>
+</section>
+
+<section class="section" id="seasonal" style="padding-top:0">
+  <div class="eyebrow">LIMITED TIME</div>
+  <h2>MENU SEASONAL</h2>
+  <p class="sub">Geser buat liat yang lain →</p>
+  <div class="geser" id="geserSeasonal">
+    <div class="card-seasonal"><img src="matcha.jpeg" alt="Matcha Berry"><span class="badge">SEASONAL</span><h3>Matcha Berry</h3><p>Matcha pure ketemu cream berry.</p><b>Rp 25.000</b></div>
+    <div class="card-seasonal"><img src="choco.jpeg" alt="Choco Berry"><span class="badge">SEASONAL</span><h3>Choco Berry</h3><p>Coklat pekat, cream berry di atas.</p><b>Rp 25.000</b></div>
+    <div class="card-seasonal"><img src="mont.jpeg" alt="Mont Blanc"><span class="badge">SEASONAL</span><h3>Mont Blanc</h3><p>Kopi hitam, cream lembut, orange zest.</p><b>Rp 28.000</b></div>
+    <div class="card-seasonal"><img src="summer.jpeg" alt="Summer Americano"><span class="badge">SEASONAL</span><h3>Summer Americano</h3><p>Americano seger, berry &amp; orange.</p><b>Rp 22.000</b></div>
+    <div class="card-seasonal"><img src="strawmilk.jpeg" alt="Strawberry Milk"><span class="badge">NON-COFFEE</span><h3>Strawberry Milk</h3><p>Susu segar, cream berry di atas.</p><b>Rp 23.000</b></div>
+    <div class="card-seasonal"><img src="butter.jpeg" alt="Butterscotch Sea Salt"><span class="badge">SEASONAL</span><h3>Butterscotch Sea Salt</h3><p>Butterscotch latte, sea salt cream, crumble Biscoff.</p><b>Rp 27.000</b></div>
   </div>
 </section>
 
 <section class="section" id="energy" style="padding-top:0">
- <section class="section" id="seasonal" style="padding-top:0">
-  <div class="eyebrow">LIMITED TIME</div>
-  <h2>MENU SEASONAL</h2>
-  <p class="sub">Geser buat liat yang lain →</p>
-
-  <div class="geser" id="geserSeasonal">
-    <div class="card-seasonal">
-      <img src="matcha.jpeg" alt="Matcha Berry">
-      <span class="badge">SEASONAL</span>
-      <h3>Matcha Berry</h3>
-      <p>Matcha pure ketemu cream berry.</p>
-      <b>Rp 25.000</b>
-    </div>
-    <div class="card-seasonal">
-      <img src="choco.jpeg" alt="Choco Berry">
-      <span class="badge">SEASONAL</span>
-      <h3>Choco Berry</h3>
-      <p>Coklat pekat, cream berry di atas.</p>
-      <b>Rp 25.000</b>
-    </div>
-    <div class="card-seasonal">
-      <img src="mont.jpeg" alt="Mont Blanc">
-      <span class="badge">SEASONAL</span>
-      <h3>Mont Blanc</h3>
-      <p>Kopi hitam, cream lembut, orange zest.</p>
-      <b>Rp 28.000</b>
-    </div>
-    <div class="card-seasonal">
-      <img src="summer.jpeg" alt="Summer Americano">
-      <span class="badge">SEASONAL</span>
-      <h3>Summer Americano</h3>
-      <p>Americano seger, berry & orange.</p>
-      <b>Rp 22.000</b>
-    </div>
-    <div class="card-seasonal">
-      <img src="strawmilk.jpeg" alt="Strawberry Milk">
-      <span class="badge">NON-COFFEE</span>
-      <h3>Strawberry Milk</h3>
-      <p>Susu segar, cream berry di atas.</p>
-      <b>Rp 23.000</b>
-    </div>
-    <div class="card-seasonal">
-      <img src="butter.jpeg" alt="Butterscotch Sea Salt">
-      <span class="badge">SEASONAL</span>
-      <h3>Butterscotch Sea Salt</h3>
-      <p>Butterscotch latte, sea salt cream, crumble Biscoff.</p>
-      <b>Rp 27.000</b>
-    </div>
-  </div>
-</section>
-
-<style>
-.geser{display:flex;gap:15px;overflow-x:auto;padding:20px 5px;scroll-snap-type:x mandatory;scrollbar-width:none}
-.geser::-webkit-scrollbar{display:none}
-.card-seasonal{min-width:220px;max-width:220px;scroll-snap-align:start;background:#fff;border-radius:20px;padding:12px;box-shadow:0 4px 15px rgba(10,30,181,.12);position:relative;text-align:left;border:1px solid #EAF1FF;transition:transform .3s ease, box-shadow .3s ease;cursor:pointer}
-.card-seasonal:hover{transform:translateY(-10px) scale(1.03);box-shadow:0 18px 35px rgba(10,30,181,.25)}
-.card-seasonal img{width:100%;height:220px;object-fit:cover;border-radius:15px;transition:transform .3s ease}
-.card-seasonal:hover img{transform:scale(1.05)}
-.badge{position:absolute;top:22px;left:22px;background:#0A1EB5;color:#fff;font-size:11px;font-weight:900;padding:5px 10px;border-radius:20px;z-index:2}
-.card-seasonal h3{margin:10px 0 5px;color:#0A1EB5}
-.card-seasonal p{margin:0 0 8px;color:#5A6B7D;font-size:14px}
-.card-seasonal b{color:#0A1EB5}
-</style>
-
-<script>
-const geser = document.getElementById('geserSeasonal');
-let autoGeser = setInterval(jalan, 2500);
-function jalan(){
-  if (geser.scrollLeft + geser.clientWidth >= geser.scrollWidth - 10) {
-    geser.scrollTo({left:0, behavior:'smooth'});
-  } else {
-    geser.scrollBy({left:235, behavior:'smooth'});
-  }
-}
-geser.addEventListener('mouseenter', () => clearInterval(autoGeser));
-geser.addEventListener('mouseleave', () => autoGeser = setInterval(jalan, 2500));
-geser.addEventListener('touchstart', () => clearInterval(autoGeser));
-</script>
-
-</style>
   <div class="eyebrow">MENU ANDALAN</div>
   <h2>LATIN ENERGY SERIES</h2>
   <p class="sub">Buat yang butuh energi buat berlayar dari pagi sampai sore. Ini line andalan Latin.</p>
   <div class="energy-grid">
     <div class="card featured">
-      <img src="aren.jpeg" alt="Latin Aren Latte Latte">
+      <img src="aren.jpeg" alt="Latin Aren Latte">
       <div class="card-body">
         <span class="tag gold">★ BEST SELLER • SIGNATURE</span>
         <h3>Latin Aren Latte</h3>
@@ -301,7 +191,7 @@ geser.addEventListener('touchstart', () => clearInterval(autoGeser));
         <span class="tag">DOUBLE SHOT</span>
         <h3>Classic Americano</h3>
         <p>Versi lebih nendang dari segala kopi. Double espresso buat yang paginya bener-bener berat.</p>
-        <div class="card-bottom"><span class="price">Rp 27.000</span><button class="add" onclick="window.open('https://wa.me/6283898071639?text=Halo Latin, mau pesan Latin Aren Latte Strong')">Pesan</button></div>
+        <div class="card-bottom"><span class="price">Rp 27.000</span><button class="add" onclick="window.open('https://wa.me/6283898071639?text=Halo Latin, mau pesan Classic Americano')">Pesan</button></div>
       </div>
     </div>
     <div class="card">
@@ -310,7 +200,7 @@ geser.addEventListener('touchstart', () => clearInterval(autoGeser));
         <span class="tag">BLACK SERIES</span>
         <h3>Sweet Lemon Americano</h3>
         <p>Americano + sentuhan lemon. Pahitnya dapet, manisnya lemon. Buat yang mau energi bersama flavour.</p>
-        <div class="card-bottom"><span class="price">Rp 18.000</span><button class="add" onclick="window.open('https://wa.me/6283898071639?text=Halo Latin, mau pesan Latin Aren Latte Americano')">Pesan</button></div>
+        <div class="card-bottom"><span class="price">Rp 18.000</span><button class="add" onclick="window.open('https://wa.me/6283898071639?text=Halo Latin, mau pesan Sweet Lemon Americano')">Pesan</button></div>
       </div>
     </div>
   </div>
@@ -323,97 +213,18 @@ geser.addEventListener('touchstart', () => clearInterval(autoGeser));
   <div class="info">
     <div class="info-box"><h3>Lokasi</h3><p><b>Fakultas Ekonomi dan Bisnis,<br>Universitas Indonesia, Depok</b><br><br>Coffee • Dimsum • Pao<br>@latincoffeebrunch di Instagram</p></div>
     <div class="info-box"><h3>Jam Operasional</h3><p><b>Senin - Jumat:</b> 07.00 - 18.00 WIB<br><b>Sabtu:</b> 07.00 - 15.00 WIB<br><b>Minggu:</b> Libur / Tutup<br><br>Datang pagi, pulang produktif.</p></div>
-    <div class="info-box"><h3>Order & Tanya</h3><p>Chat aja, jangan malu-malu.<br><br><a href="https://wa.me/6283898071639" style="color:#0A1EB5;font-weight:900;font-size:17px;">+62 838-9807-1639 →</a><br><br>Fast response di jam operasional.</p></div>
+    <div class="info-box"><h3>Order &amp; Tanya</h3><p>Chat aja, jangan malu-malu.<br><br><a href="https://wa.me/6283898071639" style="color:#0A1EB5;font-weight:900;font-size:17px;">+62 838-9807-1639 →</a><br><br>Fast response di jam operasional.</p></div>
   </div>
 </section>
 
 <footer>
-  <div class="logo" style="justify-content:center">
-    <!-- LOGO PERAHU KERTAS - VERSI PUTIH (footer background biru) -->
-    <svg width="52" height="32" viewBox="0 0 1000 600" fill="none">
-      <g fill="white" stroke="#0A1EB5" stroke-width="16" stroke-linejoin="round">
-        <polygon points="450,30 425,325 660,225"/>
-        <polygon points="110,290 425,325 320,185"/>
-        <polygon points="110,290 425,325 450,505 190,505"/>
-        <polygon points="425,325 660,225 890,210"/>
-        <polygon points="425,325 890,210 890,280"/>
-        <polygon points="425,325 890,280 800,505 450,505"/>
-      </g>
-    </svg>
-    LATIN<small style="color:#FFD9C0">COFFEE & BRUNCH</small>
+  <div class="logo">
+    <svg width="52" height="32" viewBox="0 0 1000 600" fill="none"><g fill="white" stroke="#0A1EB5" stroke-width="16" stroke-linejoin="round"><polygon points="450,30 425,325 660,225"/><polygon points="110,290 425,325 320,185"/><polygon points="110,290 425,325 450,505 190,505"/><polygon points="425,325 660,225 890,210"/><polygon points="425,325 890,210 890,280"/><polygon points="425,325 890,280 800,505 450,505"/></g></svg>
+    LATIN<small style="color:#FFD9C0">COFFEE &amp; BRUNCH</small>
   </div>
   <p style="margin:16px 0;opacity:.9">Sail Into The Flavour • Latte Indonesia</p>
   <a href="https://wa.me/6283898071639">Chat WhatsApp: +62 838-9807-1639 →</a>
   <p style="margin-top:20px;opacity:.6;font-size:13px">FEB UI, Depok • © 2026 Latin Coffee and Brunch</p>
 </footer>
-<style>
-.menu-badge{
-  display:inline-block !important;
-  padding:9px 18px !important;
-  border:1.5px solid #1D2ED6 !important;
-  border-radius:999px !important;
-  background:#FFFFFF !important;
-  color:#1D2ED6 !important;
-  font-weight:700 !important;
-  text-decoration:none !important;
-  transition:background .35s ease,color .35s ease !important;
-}
-@keyframes menuLatinPelan{
-  0%{transform:translateY(0) scale(1.05)}
-  50%{transform:translateY(-4px) scale(1.07)}
-  100%{transform:translateY(0) scale(1.05)}
-}
-.menu-badge:hover{
-  background:#1D2ED6 !important;
-  color:#FFFFFF !important;
-  animation:menuLatinPelan 1.4s ease-in-out infinite;
-}
-@media(max-width:900px){.menu-badge{padding:7px 12px !important;font-size:13px}}
-</style>
-
-<script>
-const menuLatin = ["Filosofi", "Latin Energy Series", "About Brand", "Visit Us"];
-document.querySelectorAll("nav a, header a").forEach((link) => {
-  if (menuLatin.includes(link.textContent.trim())) {
-    link.classList.add("menu-badge");
-  }
-});
-</script>
-<style>
-@keyframes perahuNgambang{
-  0%{transform:translateY(0) rotate(-2deg)}
-  25%{transform:translateY(-10px) rotate(1deg)}
-  50%{transform:translateY(-14px) rotate(2.5deg)}
-  75%{transform:translateY(-6px) rotate(-1deg)}
-  100%{transform:translateY(0) rotate(-2deg)}
-}
-.perahu-ngambang{
-  animation:perahuNgambang 4.5s ease-in-out infinite;
-  transform-origin:50% 85%;
-  will-change:transform;
-}
-.perahu-kecil{
-  animation-duration:3.5s;
-}
-</style>
-
-<script>
-// Cari semua gambar logo perahu
-document.querySelectorAll("img").forEach((img) => {
-  const info = (img.alt + " " + img.src).toLowerCase();
-  if (info.includes("logo") || info.includes("perahu") || info.includes("boat") || info.includes("latin")) {
-    img.classList.add("perahu-ngambang");
-    if (img.getBoundingClientRect().width < 90) img.classList.add("perahu-kecil");
-  }
-});
-
-// Kalo perahu gedenya bentuk SVG, bukan gambar
-document.querySelectorAll("section, div").forEach((el) => {
-  if (el.textContent.includes("PERAHU KERTAS")) {
-    const svg = el.querySelector("svg");
-    if (svg) svg.classList.add("perahu-ngambang");
-  }
-});
-</script>
 </body>
 </html>
